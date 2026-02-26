@@ -1,0 +1,9 @@
+{
+  "name": "controle-manutencao-frota",
+  "version": "1.0.0",
+  "main": "App.js",
+  "dependencies": {
+    "react": "18.x",
+    "react-native": "0.7x"
+  }
+}
